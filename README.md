@@ -1,4 +1,4 @@
-# 🍕 Fast React Pizza
+# 🍕 Pizza Co
 
 A modern pizza ordering web application built with React that demonstrates real-world frontend development using React Router, Redux Toolkit, asynchronous API integration, and responsive UI design.
 
